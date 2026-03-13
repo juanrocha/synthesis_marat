@@ -1,0 +1,178 @@
+---
+title: "On Arctic Resilience and Diversity"
+author: |
+    | \small Juan C. Rocha^1,2^, Elena Bennett?, Kevin Berry^3^, Anne-Sophie Crépin^4^, Aaron Enriquez^3,?^, Marianne Faladeau-Côte^5^, 
+    | \small Eranga Galappaththi?, Katja Malmborg, Jean-Sébastien Moore?, Susa Niiraren^1^, Garry Petereson^1^?,
+    | \small Johanna Yletyinen^7^?
+    | \footnotesize ^1^Stockholm Resilience Centre, Stockholm University, 10691, Stocholm, Sweden
+    | \footnotesize ^2^The Anthropocene Laboratory, The Royal Swedish Academy of Sciences, Stockholm, Sweden
+    | \footnotesize ^3^University of Alaska Anchorage, Anchorage, USA
+    | \footnotesize ^4^Beijer Institute of Ecological Economics, The Royal Swedish Academy of Sciences, Stockholm, Sweden
+    | \footnotesize ^5^Teluq University, Candada
+    | \footnotesize ^6^Helsinki Institute of Sustainability Science, University of Helsinki, Helsinki, Finland
+    | \footnotesize ^7^Department of Biological and Environmental Science, University of Jyväskylä, Finland
+    | \small \texttt{\href{mailto:juan.rocha@su.se}{\nolinkurl{juan.rocha@su.se}}}
+output:
+  pdf_document:
+    dev: pdf
+    keep_tex: yes
+    toc: no
+    latex_engine: xelatex
+  rtf_document:
+    toc: no
+  word_document:
+csl: /Users/juanrocha/Documents/styles/nature.csl
+bibliography: refs.bib
+citecolor: blue
+documentclass: article
+classoption:
+- onecolumn
+# font: Arial
+fontsize: 10pt
+linkcolor: blue
+urlcolor: blue
+header-includes:
+- \usepackage{dcolumn, rotating, longtable, float, array, tabularx, inputenc}
+
+#- \usepackage[switch]{lineno}
+# - \setmainfont{Arial}
+- \renewcommand{\abstractname}{}
+- \graphicspath{{figs/}}
+- \usepackage[margin=2.5cm]{geometry}
+#- \linenumbers
+#- \usepackage{setspace}
+---
+
+# Outline
+
+Target journal: Ambio (6k, no synthesis, perspective), P&N (7k), E&S(5k), ERL(4k), E&P(2-4k), GEC (6k) \| Current 4300w
+
+Introduction (1000w, current 830 but missing table1)
+
+-   The Arctic is changing, it is urgent to be able to assess resilience across cases and at larger scales that typically done. Scale mismatch on the assessments: our approach is to look at specific cases and then generalise lessons across cases.
+
+-   Resilience def and diversity proposition (Biggs et al). Open question, is it true? To what extent?
+
+-   Paragraph on previous work on diversity in the Arctic: how it has been addressed and seen (purely positive?).
+
+-   Background on MARAT project: this is a synthesis of a project collaboration. Unpack the role of diversity in building resilience.
+
+-   Purpose / aim: The role of diversity for SES resilience in the Arctic.
+
+Key lessons (4000w)
+
+-   Functional diversity is multidimensional
+
+-   Identity matters
+
+-   Exogenous good and bad + timescales
+
+-   Open ethical issues: Our role as scientists
+
+Research gaps (1000w)
+
+Discussion / Conclusion (500w)
+
+\pagebreak
+
+\begin{abstract}
+  \textit{}
+\end{abstract}
+
+# Introduction
+
+Social-ecological systems are changing faster in the Arctic than any other place on Earth [@Carson2016]. Arctic communities have endured harsh conditions for generations, adapted to extreme temperatures and nurturing traditional knowledge to navigate environmental variability, colonisation, pressures and conflicts for natural resources. The Arctic is however under unprecedented pressure. It is warming 3-4 times faster than the rest of the planet [@rantanen2022]. Its landscapes and seascapes are changing drastically, ecological communities are shifting to new configurations, socio-economic pressures such as mining, oil exploration, or shipping create conflicts with traditional ways of living [@Carson2016]. Many communities suffer from lack of economic opportunities and outmigration, meaning the youth are not necessarily interested in the traditional ways of living and as a consequence traditional knowledge is being eroded. Under current social, economic, and ecological pressures [@Huitric2016], it remains uncertain whether Arctic communities will be resilient.
+
+Resilience is the ability of any system to deal with disturbances, recover and maintain its structure and function, hence its system identity [@folke2004; @folke2016]. Resilience has two key evolutionary features, the ability to adapt and transform. Adaptability is the capacity to learn and combine knowledge to adjust responses, while transformability is the ability to move the system towards new configurations and new development trajectories [@folke2016]. Conceptual work on principles for building resilience posits that diversity is a key feature precisely because it provides options [@principl2015], the building blocks for adaptations and transformations. This preposition has however not been tested and many questions remain, e.g. how much diversity is needed, or is there too much diversity that would make the system maladaptive? Empirical investigations on the social-ecological literature are rare, however the relationship between biodiversity and resilience is a contested one in ecology [REFS].
+
+There are multiple approaches for assessing resilience, yet none of them does justice to the role of diversity in a way that is comparable across cases. For example, one can approximate resilience from time series data by identifying recovery time through statistics such as autocorrelation and variance change [@scheffer2009]. When a system is close to a tipping point, processes within it are typically slower at recovering, which often results in increases in variance and autocorrelation in measurements of key state system variables. These metrics however do not always work [@hastings2010; @boettiger2012; @rietkerk2025] and offer little insights on how adaptive and transformative capacities, or diversity is changing over time. Resilience assessments have also been performed through participatory approaches in collaboration with communities [@biggs2021]. These methods enable gaining a common understanding across actor groups, including a shared framing of the problem, identifying feedbacks that would make recovery hard, and potential courses of action. Participatory approaches, while useful locally, provide limited opportunities for comparison across case studies and have had limited applications on questions of diversity, or more general insights about adaptations and transformations.
+
+Resilience assessment methods are currently challenged by problems of scalability, comparability, external validation, and therefore generalisation [@rocha2022]. Large scale resilience assessments based on early warning signals do not necessarily translate well to local realities or decision making bodies [@knecht2025; @rietkerk2025]. Similarly, participatory approaches while necessarily do not scale up nor enable comparison across cases [@rocha2022]. Comparisons are necessary for theory development and policy making [@ragin2009redesigning; @pearl2009causality]. Only by comparing one is able to discern if a policy intervention works or not (comparing treatment against control groups). However, comparing rich case studies need to be done with intention and care, through generalization when the object of study and data allows, while applying more qualitative approaches to discover emergent patterns when this is more appropriate [@himes2025]. Here we try to leverage comparison and approximate resilience to a number of case studies in the Arctic.
+
+This synthesis paper is the result of a Belmont Forum funded project on Marine Arctic Resilience Adaptations and Transformations (MARAT). The project was inspired by how Arctic communities have been resilient to social and ecological changes in the Arctic so far [@Carson2016], but asked if they will adapt and continue with their traditional livelihoods or transform towards new social-ecological configurations? If so, what strategies can help them build resilience? The purpose of the project was twofold: first assessing changes in Arctic marine environments as well as the adaptive and transformative capacities of coastal communities to such changes. Second, we wanted to develop resilience assessment tools scalable to the Arctic region. We have case studies on salmon fisheries in Alaska [refs], co-management experiments with Arctic char fisheries in Nunavut [refs], as well as modelling resilience to future scenarios in food webs [refs] (Fig \ref{fig:map}). We developed qualitative and quantitative methods based on publicly available data to upscale resilience assessments [@rocha2022]. Despite our different case studies, methods and data sources, we were continuously reminded of the role of diversity in building resilience.
+
+\begin{figure*}[ht]
+\centering
+\includegraphics[width = 5in, height = 5in]{fig1_map}
+\caption{\textbf{Marine Arctic Resilience Adaptations and Transformations} The MARAT project studied what makes Arctic communities resilient through case studies that look into the role of diversity in food webs (modelling WP1), Nunavut Arctic char fisheries and indigenous knowledge (WP2), salmon fisheries in Alaska (WP3), and developing methods to upscale resilience assessment through public data such as labour diversity (WP4).}
+\label{fig:map}
+\end{figure*}
+
+Here we share five key lessons on the role of diversity in resilience using our Arctic case studies as examples. Diversity is however a multifaceted concept that has applications in biology, ecology, economics, and many other sciences. Table 1 offers a summary of the different definitions and metrics of diversity with examples applied to the Arctic.
+
+| Concept | Definition |
+|----|----|
+| Biodiversity: | is variety of life on Earth. It has multiple dimensions (genetic, species, ecosystems), and it is commonly assessed across scales (alpha: local, beta: ratio between local and regional, gamma: total diversity in a landscape or region) with indexes that quantify the relationship between richness and evenness, such as the Shannon or Simpson diversity indexes. |
+| Biocultural diversity: | is the diversity of all manifestations of life: biological, cultural and linguistic |
+| Diversity of choice: | is the variety of options or pathways available to an entity. In foodwebs, for example, is the amount of food sources available to an organism. In trade, it is the amount of trade partners from which one can outsource a product. |
+| Spatial heterogeneity: | is the uneven distribution of species or entities in within an area. The entities can reflect biological species, but also categories reflecting environmental or social features. |
+| Functional diversity: | In ecology it is the number of functionally different species within a community; in economics and business studies, it is the number of people with different knowledge, background or skills working together. |
+| Response diversity: | is the variety of responses a system or entity has available to deal with disturbances of all kinds. |
+
+: Types of diversity
+
+# Key lessons
+
+## Functional diversity is multidimensional
+
+Diversity is commonly considered as one of the key components of both ecosystem and SES resilience. Traditionally, ecological research focused on assessing species diversity, but more recently attention has largely shifted towards functional diversity, particularly when analysing system resilience. Functional diversity is the variety of biological traits, or strategies, that are present in ecological communities, and as such define ecosystem function. Such traits can include, for example, different strategies in organism growth, reproduction or feeding behaviour. When functional diversity is high, the species or organisms that share the same environment contribute to the system by providing a broad range of different functions important for maintaining key ecosystem dynamics, ultimately supporting ecosystem resilience and sustainable production of ecosystem services.
+
+However, even if functional diversity, and also functional redundancy promote ecosystem resilience as different species fulfill a similar functional role in the ecosystem, they may not have the same importance for people. For example, the ongoing warming of Arctic marine systems extends the Northern habitat boundaries of boreal fish, such as salmon and mackerel. While this borealization of the Arctic seas is likely to increase the biodiversity and possibly functional diversity in the region [@kortsch2012], there is also a risk that the new species out compete the endemic Arctic fish, such as the Arctic char. From the ecosystem perspective both of these species fulfill the function of a generalist top predator. However, the economic and cultural value of these species to the locals is different, making them not interchangeable from the socioeconomic perspective, and there is, for example, a high preference of Arctic char as a traditional food in many Inuit communities over salmon [REFS]. Also, the nutritional values between the two species differ \<here link to Marie Helene’s studies?\>. Hence, the borealization of Arctic ecosystems can from a biodiversity, as well as even from the functional diversity (possibly also response diversity) be beneficial. From the SES perspective, however, functional diversity becomes a more complex and multifaceted issue and there may not be a clear match between functional ecosystem diversity and functional diversity from the socioeconomic perspective. There may even be potential conflicts between maintaining the ecologically significant level of functional diversity and the benefits that the societies derive from ocean ecosystems.
+
+Discovering the importance of functional diversity in relation to species diversity (or biodiversity) has resulted in increased popularity of trait-based and functional group approaches and methods. The first has been used e.g. for identification of early warning indicators in ecosystems, and both also provide an approach to simplify ecological complexity, and are commonly used in marine food web models that are also used to run scenario projections. These approaches gaining in popularity sometimes also override the species specific approaches, the results of which often can be more intuitive to local stakeholders and populations [REF]. 
+
+Functional diversity is an important facet of ecological resilience, but the issue gets more multifaceted when addressing SES systems. New species may increase biodiversity at first and secure functional traits, but unaccounted interactions (e.g. disease, competition of invasive species) can have detrimental long term effects. Thus there are potential temporal lags and tipping dynamics to account for. In our case studies we observed that the broader portfolio of fish species can increase the resilience of fisheries both as livelihoods and economic activities.
+
+## Identity matters
+
+Diversity, biological or social, is typically assessed by counting the amounts of different entities types (e.g. richness, evenness). However, one could get similar or higher levels of diversity (biological, social) but unique features can be lost if the identity of the elements is not taken into account. For example, if a species adapted to the Arctic goes extinct, the adaptations and genetic diversity is lost. This is a concern for Arctic borealisation [REFS], or the movement of species from temperate latitudes into the Arctic which is expected to occur with climate change [REFS]. Another example is if a livelihood on a community goes extinct, the traditional ecological knowledge associated with the cultural practice is lost. A cannonical example explored in the Arctic Resilience Assessment [@Huitric2016] is that of Teriberka (Russia) where first nomadic indigenous communities were forced to settled down to develop a fishery industry. However, as new ports were constructed, the fishing industry moved away and the town was left behind with limited opportunities to do fishing and traditional knowledge loss for reindeer herding. As a consequence, Teriberka suffers one of the highest rates of unemployment and emmigration in the region [@Huitric2016].
+
+The identity of diversity lost, biological or social, can thus have impacts on self-determination. Losing key species or cultural practices can undermine the community role of the fisher or herder, and consequently reduce the adaptive capacity of the community. In fact, we found that communities in the Arctic who tend to be resilient either by maintaining their livelihoods tend to have a strong capacity to self-organize and stronger self-determination [@rocha2022]. This was also true for communities who transformed towards a different set of livelihoods that enables them to keep living and practicing their cultural traditions. An example of such transformation is the community of Husavik (Iceland) where whalers transformed their livelihoods towards eco-tourism by using their traditional knowledge, their social and economic capital to shift towards a new economic activity [@Huitric2016].
+
+Identifying the multiple facets of diversity, and the relevance of identity, can be supported by various scientific and participatory methods. Some methods are primarily designed for measuring different facets of diversity such as functional, genetic diversity, species richness, or evenness, through metrics such as the Shannon or Simpson indexes. Mixed methods based approaches combined with Indigenous and local knowledge are particularly appropriate to also provide nuance about diversity. These are methods such as multiple types of models which could be aimed at representing diversity like food web models or summarizing insights from ensemble models of climate science. Methods to improve decision support can also put substantial focus on diversity; examples include resilience assessments [@biggs2021], and tools for ecosystem based management. Some methods are particularly appropriate to unveil the diversity of opinions, tastes and human behavior, such as valuation methods and diverse participatory methods and interview techniques [REF ASC paper].
+
+Traditional economic analyses focus on quantifiable metrics. Regional economic analyses consider how different sectors of the economy contribute to overall productivity, and they provide information on economic measures such as output, employment, or added value. In the Arctic, there is an emphasis on industries like resource extraction (e.g., oil, gas, coal), fishing, and tourism. The issue with these kinds of approaches for the Arctic context is that they miss key aspects that are crucial to everyday life in the Arctic. Focusing on fish as an example, species like Arctic char and salmon contribute to economic revenue and generate jobs (e.g., commercial fishing, processing). However, they also generate immense cultural and intrinsic values to various groups of people. It is not just the resource that matters in these contexts. Identity matters, in that identity dictates the full nature of how a group might interact with or conceptualize a resource.
+
+A framework used in economics to expand the suite of possible interactions between humans and natural resources is the total economic value framework [@devalck2023]. The framework posits that value from a resource consists of both use value and nonuse value. The former revolves around direct economic benefits, such as consumptive benefits from participation in subsistence hunting or fishing opportunities. The latter includes concepts that are harder to quantify. This could include value from the mere existence of fish or wildlife species that are hunted, as well as value generated by continuing cultural traditions and lifestyles that link closely to group identity. Another relevant economic framework is that of ecosystem accounting, for example following the System of Environmental-Economic Accounting - Ecosystem Accounting (SEEA-EA) [@edens2022]. Regardless of the framework considered, benefits humans obtain from ecosystems can be classified into various categories: provisioning services (e.g., direct products that come from ecosystems), regulating services (e.g., ecosystem processes that sustain and moderate natural phenomena, such as water purification), and cultural services (e.g., non-material benefits that guide cultural, intellectual, and social development) [@MEA2003]. Together, they capture different facets of diversity (both biological and social) in terms of uses, preferences or cultural practices beyond monetary valuations.
+
+The Arctic provides a unique context in which the influence of nonmarket values and ecosystem services, especially cultural, is critical and magnified. Subsistence lifestyles are heavily prominent still, and they contribute not only to survival but also well-being and cultural traditions. There may be limited economic alternatives for certain groups. This has created a high intertwiness of ecosystems and culture that is hard to find elsewhere. The Arctic is a barometer of global environmental changes, especially when it comes to climate change and biodiversity loss. Said differently, there are many nonmarket benefits provided by the Arctic (carbon sequestration, climate regulation) that have implications across the globe. Nonmarket values from the Arctic are thus not just important at the local scale, but at the global scale.
+
+The Arctic setting introduces high complexity across all the scales of the identity spectrum. Existing economic, policy, and governance tools may have no successful ways of accounting for heterogeneity in preferences, especially when those preferences cover nonmarket aspects that are hard to measure, at least quantitatively. The reality that conditions are changing rapidly is compounding the problem: relationships with natural resources are changing by necessity, at a speed that can be too fast to adapt. Uncovering information about the nonmarket ways in which people benefit from ecosystems and natural resources is challenging even in static settings. In a dynamic setting, the challenge is compounded greatly. To mitigate this, one possibility is accounting for values qualitatively, bringing the voices of more groups to the table. Participatory methods may help consider interconnectedness in management decisions, or create less-rigid decision-making mechanisms that can account for fast changes.
+
+## **Exogenous forcing can change diversity while connecting time scales**
+
+Exogenous inputs can increase diversity in the short run but be detrimental in the long term by potentially eroding existing response diversity against certain pressures. Species functional diversity does not ensure diversification in an economic sense. SES can be fragile if there are limited substitutes for some species economically, while increasing the risks of hazards. For example, coastal fishing in Alaska is focused on different types of salmon, an andronomous species characterized by migrations between between marine and freshwater environments. There are subpopulations that migrate every other year, increasing genetic diversity. However, multi-year marine heatwaves affected all stocks [@oke2020; @smith2021], and increased reliance on farmed salmon has reduced the genetic diversity of the stock, hence adaptive capacity to such shocks.
+
+These shocks can be rare and large, or small and more frequent, but they are connected across time scales and influence the incentives for how we respond to them. The time scales are related - choices in the short term influence the possibilities in the long run, and big shocks can constrain short-run choices. One of our case studies on salmon hatcheries in Bristol Bay serves as an example. It is one of the largest fisheries in the area by value, and like many other locations in Alaska, there is a lack of alternative economic base leading to fragility and encouraging stocking or supplementing salmon. Hatcheries are a potential safeguard in the short term, but overdoing it can undermine genetic diversity in the long term making the stock susceptible to e.g. disease. Likewise, if an external shock occurs like a heatwave, it can wipe out entire stocks since response diversity is loss. While reducing short term variability an economic risks, hatcheries can increase long term ecological risks or even industry collapse.
+
+Can we build hatcheries in ways that minimize impacts? What is the right set of incentives to do so, or how does it reflect manager goals? \<short paragraph by Kevin showcasing modelling results\>
+
+Diversity of opinions -specially opinions from groups external to the Arctic that see the region as a source of resources – might decrease the ability to make decisions fast, on time, or to experiment and learn management options. For example, the Arctic Council decision making works by consensus. The fact that two constituent nations, Russia and the United States, are at war or menacing of invading territories, makes any attempt to make inclusive management plants a challenge, specially when some of their political leaders downplay or even deny climate change as a threat to the Arctic. A more local example is Bristol Bay salmon, if the political discussion about the impacts of the hatchery delay management choices by ignoring time scales, we will probably have a worst situation to manage in the near future. Another exogenous feature that can impact diversity is technology. Some times new technologies risk losing traditional skills to deal with uncertainty and disturbances (e.g. GPS reliance or weather forecasts in fishing and hunting).
+
+## Ethical challenges
+
+Diversity in methods and ways of knowing contributes to ethical research and an enriched understanding of complex changes. MARAT is an example of transdisciplinary project with a plurality of methods. Some of the benefits we identified includes ethical responsibility to work with Indigenous knowledge holders while working in and about their lands; and enriched understanding (i.e. two way seeing [@reid2020]). It helped us to decide what to look at, including a wide range of SES features such as relational [@bennett2024], or nutritional [@bolduc2025]. Different metrics of diversity offer numbers that are comparable across scales (e.g. alpha, beta or gamma); however they do not help dealing with the issues of identity identified above. Focusing on some metrics might obscure relevant but harder to quantify dimensions [@díaz2020]. Weaving qualitative methods can bring complementary lenses and bring more depth of understanding. However, there are challenges in engaging with a diversity of voices and methods. This makes the research solidly rooted in the local contexts, but harder to generalize to broader scales or compare across places.
+
+There are ethical implications to overlooking the interactions between different types of diversity (Table 1). In the Arctic, species diversity is expected to increase, but what does this mean for functional and response diversity. What does this mean for humans and their preferences and cultural beliefs? How do changing or increasing ecological diversity interact with choice or cultural diversity? Even if new species were to fulfill key ecological functions, what are the implications for Indigenous and local communities? Using and weaving multiple methods and their results helps to study different facets of diversity and their interactions, including synergies and tradeoffs.
+
+For instance, protecting ecological diversity without considering cultural diversity can undermine the latter. There are examples where conservation measures imposed in a top-down fashion to protect biodiversity were to the detriment of traditional practices and cultural connection to the lands of Indigenous peoples (provide examples). However, a growing awareness of these ethical impacts fostered positive transformations toward decolonizing conservation, and there are good examples of initiatives reconciling protection of ecological and cultural diversities (e.g., Inuit-led MPAs in the Canadian Archipelago [REFS]).
+
+In the Arctic, there are more and more co-management schemes in place; however, there are ethical implications to consider otherwise it may perpetuate top-down dynamics. Co-management brings diversity but if not well managed and navigated, can perpetuate inequality and complexify management processes. Adaptive co-management and its benefits, but key ingredients are required [@galappaththi2022]. A move toward self-determination is desired in many regions including some where co-management is in place [\@rocha2022](e.g.%20cite%20scenario%20report%20and%20paper%202.3.1%20and%202.3.2).
+
+-   Indigenous self-determination could be more efficient compared with current co-management structures [incomplete paragraph by Marianne on GoogleDoc]
+
+-   Traps and risks of participatory work, faling to include the right actors. [incomplete paragraph by Marianne on GoogleDoc]
+
+# Research gaps
+
+Diversity is one of the building principles of resilience [@biggs2021], yet we don’t know to what extent it holds true across scales and domains (social, ecological, cultural, political). Diversity is often essential to maintain function and responses. Yet in most systems there are limits to the accumulation of new entities, and it is costly to maintain such diversity. For example, in a political system a diverse set of voices can enrich and improve decision making, but at the cost of potentially slowing down timely action. The voices of minorities, or people without a voice in the political process (e.g. children or future generations) are often ignored. In ecology, biodiversity is not necessarily linked to better resilience or stability. The relationship is heavily debated, and it has been shown that high diversity can maintain undesirable ecological configurations (e.g. eutrophic lakes). Whether the relationship between resilience and diversity is monotonic, saturates, or has decreasing returns is still an open question. A more mechanistic understanding of this functional form is needed to go beyond heuristics.
+
+Comparison of place based research is difficult due to context dependence, yet it is a necessary condition to advance scientific knowledge [@ragin2009redesigning; @pearl2009causality]. Comparative studies are essential to be able to distill theories of change, test the effectiveness of policies, management plans or intervention programs, as well as construction of counterfactuals in theory development [@ragin2009redesigning; @pearl2009causality]. Comparison is not only a scientific exercise. Comparing across communities what worked or not in their particular context can spark innovations or suggest institutional arrangements or management practices that are transferable from one SES to another [@Carson2016]. For that to work, networks of collaboration across communities need to be in place, such that information flow and experimentation is encouraged [@Huitric2016; @rocha2022; @olsson2004].
+
+Arctic communities, their culture, traditions and livelihoods have been resilient [@Carson2016; @rocha2022]. But we do not know if they will stand the social, climatic and ecological changes predicted to the end of the century. While the Arctic has already warmed about 4C [@rantanen2022], on the most optimistic scenario of 2C mean global warming, the Arctic region is expecting a mean temperature increase of 16C compared to pre-industrial levels. The magnitude and speed of change is larger than any other area on Earth, and outside the range of variability that Indigenous people have experienced in the last 12000 years [@Carson2016]. How traditional livelihoods will be maintained (e.g. reindeer herding, fishing, hunting) on landscapes and seascapes that will be changing to completely different ranges of climate and ecological conditions are areas of future research.
+
+Knowledge co-production is essential to design plans forward. However, scientific methods that are up to the task of dealing with knowledge plurality in a decolonizing fashion are only starting to be applied. Our case studies in Canada showcase the level of commitment and engagement necessary to build trust with communities and develop long term research programs. We have experimented with art-based methods, futuring, film making, participatory workshops with youth, or citizen science initiatives. Yet it is unclear what would be the most appropriate combination of methods. Data sovereignty practices are not agreed upon across countries or regions in the Arctic. 
+
+Funding mechanisms need to stand up to the challenge that these long term community engagement requires. Some of the success of our experiences in the Arctic has been thanks to the ability to connect multiple research projects to continue nurturing collaborative relationships with our partners on the ground. However, research funding cycles are often too short (3-4 years) and our ability to meaningfully engage with the communities is threatened by both intermittency of funding or funding cuts in several of the countries where we work. Long term funding mechanisms are necessary to advance social-ecological research in the Arctic.
+
+# Conclusions
